@@ -6,6 +6,7 @@
 [![Version](https://img.shields.io/badge/version-1.0.3-0ea5e9.svg)](https://github.com/danteder/qnap-yt-dlp/releases)
 [![Platform](https://img.shields.io/badge/platform-QNAP%20QTS%205.x%20%7C%20QuTS-10b981.svg)](#)
 [![Arch](https://img.shields.io/badge/arch-x86__64%20%7C%20arm__64-818cf8.svg)](#)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 ---
 
